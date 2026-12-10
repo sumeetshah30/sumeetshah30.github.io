@@ -685,7 +685,29 @@ var result = await kernel.InvokePromptAsync(
 </div></div>
 
 <div id="caseOverlay" class="case-overlay" data-lenis-prevent aria-hidden="true"><div class="case-dialog" data-lenis-prevent role="dialog" aria-modal="true" aria-labelledby="caseTitle"><button id="caseClose" class="case-close" aria-label="Close case study">×</button><div class="case-eyebrow" id="caseEyebrow"></div><h2 id="caseTitle">Project</h2><p id="caseSummary"></p>
-<div class="shots" id="cogShots" hidden>
+<div class="shots" data-for="finora" hidden>
+  <figure class="shot-main">
+    <button type="button"><img src="images/finora/1.png" alt="Finora screen 1" loading="lazy" onerror="this.closest('figure').remove()"></button>
+    <figcaption>Finora: screen 1.</figcaption>
+  </figure>
+  <figure>
+    <button type="button"><img src="images/finora/2.png" alt="Finora screen 2" loading="lazy" onerror="this.closest('figure').remove()"></button>
+    <figcaption>Finora: screen 2.</figcaption>
+  </figure>
+  <figure>
+    <button type="button"><img src="images/finora/3.png" alt="Finora screen 3" loading="lazy" onerror="this.closest('figure').remove()"></button>
+    <figcaption>Finora: screen 3.</figcaption>
+  </figure>
+  <figure>
+    <button type="button"><img src="images/finora/4.png" alt="Finora screen 4" loading="lazy" onerror="this.closest('figure').remove()"></button>
+    <figcaption>Finora: screen 4.</figcaption>
+  </figure>
+  <figure>
+    <button type="button"><img src="images/finora/5.png" alt="Finora screen 5" loading="lazy" onerror="this.closest('figure').remove()"></button>
+    <figcaption>Finora: screen 5.</figcaption>
+  </figure>
+</div>
+<div class="shots" data-for="cognify" hidden>
   <figure class="shot-main">
     <button type="button"><img src="images/cognify/main.png" alt="Cognify main workspace" loading="lazy"></button>
     <figcaption>Workspace: the starting point for exploring your documents.</figcaption>
@@ -713,7 +735,7 @@ var result = await kernel.InvokePromptAsync(
   <p></p>
 </dialog>
 <h3>Architecture and request flow</h3><p class="case-note" id="caseArchNote"></p><div class="case-architecture" id="caseArchitecture" aria-label="Project architecture"></div><div class="case-columns"><div><h3>Problem and intent</h3><p id="caseProblem"></p><h3>Key engineering decisions</h3><ul id="caseDec"></ul></div><div><h3>Stack</h3><ul id="caseTech"></ul><div id="caseDoneW"><h3>Implemented / explored</h3><ul id="caseDone"></ul></div><h3>Planned or in progress</h3><ul id="casePlan"></ul></div></div>
-<h3>What I'd evaluate next</h3><p id="caseNext"></p><p class="case-note">No live demo is published yet. The repository README is the source of truth for current status.</p><a id="caseRepo" class="btn" href="#" target="_blank" rel="noopener">View on GitHub ↗</a></div></div>
+<h3>What I'd evaluate next</h3><p id="caseNext"></p><a id="caseRepo" class="btn" href="#" target="_blank" rel="noopener">View on GitHub ↗</a></div></div>
 <div class="debug-overlay" id="debugOverlay" data-lenis-prevent aria-hidden="true">
  <section class="debug-dialog" data-lenis-prevent role="dialog" aria-modal="true" aria-labelledby="debugTitle">
   <div class="debug-top"><span>DEBUG LAB / C# · LINQ · API · SQL</span><button class="debug-close" id="debugClose" aria-label="Close Debug the Code">×</button></div>
@@ -955,9 +977,9 @@ document.querySelectorAll('.case-open').forEach(b=>b.addEventListener('click',()
 
 <script>
 (()=>{
- const shots=document.getElementById('cogShots'),view=document.getElementById('shotView');
- document.querySelectorAll('.case-open').forEach(b=>b.addEventListener('click',()=>shots.hidden=b.dataset.case!=='cognify'));
- shots.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+ const view=document.getElementById('shotView');
+ document.querySelectorAll('.case-open').forEach(b=>b.addEventListener('click',()=>document.querySelectorAll('.shots').forEach(g=>g.hidden=g.dataset.for!==b.dataset.case)));
+ document.querySelectorAll('.shots button').forEach(b=>b.addEventListener('click',()=>{
   const img=b.querySelector('img'),big=view.querySelector('img');
   big.src=img.src;big.alt=img.alt;
   view.querySelector('p').textContent=b.nextElementSibling.textContent;
