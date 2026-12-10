@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>Sumeet Shah — Full Stack Software Engineer (.NET, Angular, Cloud, Applied AI)</title>
+<title>Sumeet Shah</title>
 <meta name="description" content="Sumeet Shah is a full stack software engineer in India building ASP.NET Core APIs, Angular clients and cloud-deployed systems, with a growing focus on applied AI."/>
 <meta name="theme-color" content="#F5F4F6"/>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23111'/%3E%3Cpath d='M50 14C53 40 60 47 86 50 60 53 53 60 50 86 47 60 40 53 14 50 40 47 47 40 50 14Z' fill='%23F2EFEA' stroke='%236A3DF0' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E"/>
@@ -371,7 +371,7 @@ nav.pill .tgl{position:static;width:40px;height:40px;background:transparent;colo
 .hero-stack{margin:1.65rem 0 0;color:var(--ink);font:500 .76rem var(--ext);letter-spacing:.2em;text-transform:uppercase}.hero-stack i{font-style:normal;color:var(--cobalt);padding:0 .35rem}.hero-rotate{margin:.85rem 0 0;color:var(--muted);font:400 .7rem var(--mono);letter-spacing:.04em}.hero-rotate span{display:inline-block;min-width:9ch;color:var(--cobalt);text-align:left;transition:opacity .25s}
 .lede{max-width:37rem;margin:1rem auto 1.7rem;color:var(--muted);font-size:clamp(.98rem,1.35vw,1.1rem);line-height:1.7}.cta{justify-content:center;gap:.75rem}.cta .btn{min-width:150px}.cta .btn span{margin-left:.5rem}
 .hero-social{display:flex;justify-content:center;flex-wrap:wrap;gap:1.4rem;margin:1.6rem 0 0;font:500 .7rem var(--ext);letter-spacing:.1em;text-transform:uppercase}.hero-social a{color:var(--muted);text-decoration:none;transition:color .2s}.hero-social a:hover{color:var(--cobalt)}
-.hero-bottom{width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-top:2.7rem;padding-top:1rem;border-top:1px solid color-mix(in srgb,var(--rule) 75%,transparent)}
+.hero-bottom{width:100%;display:flex;align-items:center;justify-content:center;gap:1rem;margin-top:2.7rem;padding-top:1rem;border-top:1px solid color-mix(in srgb,var(--rule) 75%,transparent)}
 .hero-chips{display:flex;flex-wrap:wrap;gap:.45rem}.hero-chips span{border:1px solid var(--rule);border-radius:99px;padding:.28rem .65rem;color:var(--muted);font:400 .64rem var(--mono)}
 .request-ticker{display:flex;align-items:center;gap:.55rem;color:var(--muted);font:400 .64rem var(--mono);white-space:nowrap}.ticker-dot{width:6px;height:6px;border-radius:50%;background:#35a875;box-shadow:0 0 0 4px rgba(53,168,117,.12)}.ticker-label{font-size:.57rem;letter-spacing:.12em;color:var(--ghost)}.request-ticker code{font:inherit}.request-ticker code b{color:var(--cobalt);font-weight:400}
 #hero .scrollcue{z-index:2;left:50%;bottom:1.3rem;transform:translateX(-50%);display:flex;flex-direction:column;gap:.55rem;font-size:.62rem;letter-spacing:.17em}#hero .scrollcue i{position:relative;width:1px;height:26px;background:var(--rule);overflow:hidden}#hero .scrollcue i::after{content:'';position:absolute;inset:0;background:var(--cobalt);transform:translateY(-100%);animation:scrollTrace 1.7s ease-in-out infinite}@keyframes scrollTrace{to{transform:translateY(100%)}}
@@ -387,6 +387,26 @@ nav.pill .tgl{position:static;width:40px;height:40px;background:transparent;colo
 @media(max-width:390px){#h1{font-size:2.35rem}.hero-eyebrow{font-size:.55rem}.hero-chips span{font-size:.57rem;padding:.25rem .5rem}.request-ticker{gap:.35rem}.ticker-label{display:none}}
 @media(prefers-reduced-motion:reduce){.hero-aurora,.scrollcue i::after{animation:none!important}.hero-network{display:none}}
 
+
+/* ===== Hero: big name + soft aurora ===== */
+.hero-aurora{inset:0;overflow:hidden;filter:none;background:none;animation:none}
+.hero-aurora .ab{position:absolute;display:block;border-radius:50%;width:55vmax;height:55vmax;filter:blur(90px);opacity:.38;will-change:transform}
+.ab1{left:-14%;top:-20%;background:radial-gradient(circle,#F6C1BB 0%,transparent 68%);animation:abA 40s ease-in-out infinite alternate}
+.ab2{right:-16%;top:-4%;background:radial-gradient(circle,#C3CEFF 0%,transparent 68%);animation:abB 46s ease-in-out infinite alternate}
+.ab3{left:16%;bottom:-32%;background:radial-gradient(circle,#FFD3E3 0%,transparent 68%);animation:abC 44s ease-in-out infinite alternate}
+.ab4{right:10%;bottom:-26%;width:42vmax;height:42vmax;background:radial-gradient(circle,#CBEAFF 0%,transparent 68%);opacity:.3;animation:abD 50s ease-in-out infinite alternate}
+@keyframes abA{0%{transform:translate3d(0,0,0)}100%{transform:translate3d(7vw,6vh,0)}}
+@keyframes abB{0%{transform:translate3d(0,0,0)}100%{transform:translate3d(-7vw,5vh,0)}}
+@keyframes abC{0%{transform:translate3d(0,0,0)}100%{transform:translate3d(6vw,-6vh,0)}}
+@keyframes abD{0%{transform:translate3d(0,0,0)}100%{transform:translate3d(-6vw,-5vh,0)}}
+body[data-pal=ink] .hero-aurora .ab{opacity:.16}
+#hero #h1{max-width:none;margin:0 auto;font:600 clamp(3.4rem,11.5vw,11.5rem)/.98 var(--disp);letter-spacing:-.06em}
+#hero #h1 .ln{white-space:nowrap;padding:.02em 0 .1em}
+#hero #h1 .ln:first-child{font-size:.5em;line-height:1.1;font-weight:500;color:var(--muted);letter-spacing:-.04em;padding-bottom:0}
+#hero #h1 em{background:none;color:var(--ink);-webkit-text-fill-color:currentColor}
+.hero-sub{margin:1.3rem 0 0;color:var(--muted);font:400 clamp(1.05rem,1.9vw,1.5rem)/1.4 var(--disp);letter-spacing:-.01em}
+@media(max-width:760px){#hero #h1{font-size:clamp(3rem,15vw,5.2rem);max-width:none}.hero-aurora .ab{width:90vmax;height:90vmax;filter:blur(70px)}}
+@media(prefers-reduced-motion:reduce){.hero-aurora .ab{animation:none!important}}
 </style>
 </head>
 <body>
@@ -401,15 +421,15 @@ nav.pill .tgl{position:static;width:40px;height:40px;background:transparent;colo
 <ul class="mm-list"><li><a href="#hero">Home</a></li><li><a href="#about">About</a></li><li><a href="#projects">Works</a></li><li><a href="#experience">Highlights</a></li><li><a href="#stack">Toolkit</a></li><li><a href="#approach">Engineering</a></li><li><a href="#applied-ai">Applied AI</a></li><li><a href="#writing">Writing</a></li><li><a href="#contact">Contact</a></li></ul>
 <div class="mm-side"><p class="k">Start a conversation</p><a class="mm-big" href="#contact">Use the contact form</a><p class="k">Elsewhere</p><a href="https://github.com/sumeetshah30" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/sumeet-shah30" target="_blank" rel="noopener">LinkedIn</a><a href="SumeetShah-Resume.pdf">R&eacute;sum&eacute; (PDF)</a></div></div>
 <main>
-<section id="hero" aria-labelledby="h1"><canvas class="hero-network" id="heroNetwork" aria-hidden="true"></canvas><div class="hero-aurora" aria-hidden="true"></div><div class="hero3"><div class="h3l">
-<div class="hero-eyebrow rv"><span class="eyebrow-mark"></span> Sumeet Shah <span class="eyebrow-dot">·</span> Full Stack Software Engineer</div>
-<h1 id="h1" aria-label="I build what happens between the click and the query."><span class="ln"><span>I build what happens</span></span><span class="ln"><span>between the <em>click</em></span></span><span class="ln"><span>and the <em>query.</em></span></span></h1>
-<p class="hero-stack rv">.NET <i>·</i> Angular <i>·</i> Azure <i>·</i> Applied AI</p>
-<p class="hero-rotate rv">I work across <span id="rotatingFocus">APIs</span></p>
+<section id="hero" aria-labelledby="h1"><canvas class="hero-network" id="heroNetwork" aria-hidden="true"></canvas><div class="hero-aurora" aria-hidden="true"><i class="ab ab1"></i><i class="ab ab2"></i><i class="ab ab3"></i><i class="ab ab4"></i></div><div class="hero3"><div class="h3l">
+<div class="hero-eyebrow rv"><span class="eyebrow-mark"></span> Full Stack Software Engineer</div>
+<h1 id="h1" aria-label="Hi, I'm Sumeet Shah."><span class="ln"><span>Hi, I’m</span></span><span class="ln"><span><em>Sumeet Shah.</em></span></span></h1>
+<p class="hero-sub rv">I build what happens between the click and the query.</p>
+<p class="hero-rotate rv">I work across <span id="rotatingFocus">cloud systems</span></p>
 <p class="lede rv">I build enterprise web applications, from Angular interfaces to ASP.NET Core services. My experience includes insurance platforms serving users in the US and Canada.</p>
 <div class="cta rv"><a class="btn" href="#projects">Explore my work <span aria-hidden="true">↗</span></a><a class="btn ghost" href="#contact">Get in touch</a></div>
 <div class="hero-social rv" aria-label="Social links"><a href="https://github.com/sumeetshah30" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/sumeet-shah30" target="_blank" rel="noopener">LinkedIn ↗</a><a href="mailto:sumeetshah7007@gmail.com">Email ↗</a><a href="SumeetShah-Resume.pdf">Résumé ↓</a></div>
-<div class="hero-bottom rv"><div class="hero-chips"><span>ASP.NET Core</span><span>C#</span><span>Angular</span><span>SQL Server</span><span>Azure</span></div><div class="request-ticker"><span class="ticker-dot"></span><span class="ticker-label">DEMO TRACE</span><code id="requestTicker">GET /api/policies <b>→</b> 200 OK</code></div></div>
+<div class="hero-bottom rv"><div class="request-ticker"><span class="ticker-dot"></span><span class="ticker-label">DEMO TRACE</span><code id="requestTicker">GET /api/policies <b>→</b> 200 OK</code></div></div>
 </div></div><a class="scrollcue" href="#marquee"><span>Scroll to explore</span><i></i></a></section>
 
 <section id="marquee" aria-label="What I build"><div class="mq-track"><span>Let's build</span><svg class="sq" viewBox="0 0 120 40" aria-hidden="true"><path d="M6 30C28 4 52 4 68 20S102 34 114 10"/></svg><span>Web APIs</span><svg class="sq" viewBox="0 0 120 40" aria-hidden="true"><path d="M6 30C28 4 52 4 68 20S102 34 114 10"/></svg><span>Angular apps</span><svg class="sq" viewBox="0 0 120 40" aria-hidden="true"><path d="M6 30C28 4 52 4 68 20S102 34 114 10"/></svg><span>Cloud systems</span><svg class="sq" viewBox="0 0 120 40" aria-hidden="true"><path d="M6 30C28 4 52 4 68 20S102 34 114 10"/></svg><span class="hot">Applied AI</span></div></section>
@@ -856,6 +876,11 @@ document.querySelectorAll('.case-open').forEach(b=>b.addEventListener('click',()
 </script>
 
 <script>
+(()=>{const el=document.getElementById('rotatingFocus');if(!el||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ const words=['cloud systems','APIs','Angular apps','applied AI'];let k=0;
+ setInterval(()=>{el.style.opacity='0';setTimeout(()=>{k=(k+1)%words.length;el.textContent=words[k];el.style.opacity='1'},250)},2800)})();
+</script>
+<script>
 (()=>{
  const canvas=document.getElementById('heroNetwork'),hero=document.getElementById('hero');
  if(!canvas||!hero)return;
@@ -877,7 +902,7 @@ document.querySelectorAll('.case-open').forEach(b=>b.addEventListener('click',()
  const io=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;if(visible)start();else stop()},{threshold:0});io.observe(hero);
  window.addEventListener('resize',resize,{passive:true});hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();pointer.x=e.clientX-r.left;pointer.y=e.clientY-r.top},{passive:true});hero.addEventListener('pointerleave',()=>{pointer.x=-1000;pointer.y=-1000});
  resize();if(!reduce)start();
- const focus=document.getElementById('rotatingFocus');if(focus){const words=['APIs','Angular apps','cloud systems','applied AI'];let k=0;setInterval(()=>{focus.style.opacity='0';setTimeout(()=>{k=(k+1)%words.length;focus.textContent=words[k];focus.style.opacity='1'},220)},2400)}
+ 
  const ticker=document.getElementById('requestTicker');if(ticker){const traces=['GET /api/policies','POST /api/claims','SELECT * FROM policies','GET /api/customers'];let i=0;setInterval(()=>{i=(i+1)%traces.length;ticker.innerHTML=traces[i]+' <b>→</b> '+(i===2?'QUERY OK':'200 OK')},3200)}
 })();
 </script>
