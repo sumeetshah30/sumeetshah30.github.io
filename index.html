@@ -407,6 +407,18 @@ body[data-pal=ink] .hero-aurora .ab{opacity:.16}
 .hero-sub{margin:1.3rem 0 0;color:var(--muted);font:400 clamp(1.05rem,1.9vw,1.5rem)/1.4 var(--disp);letter-spacing:-.01em}
 @media(max-width:760px){#hero #h1{font-size:clamp(3rem,15vw,5.2rem);max-width:none}.hero-aurora .ab{width:90vmax;height:90vmax;filter:blur(70px)}}
 @media(prefers-reduced-motion:reduce){.hero-aurora .ab{animation:none!important}}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:28px 0}
+.shots[hidden]{display:none}
+.shots figure{margin:0;min-width:0}
+.shots .shot-main{grid-column:1/-1}
+.shots button{display:block;width:100%;padding:0;border:1px solid var(--rule);background:var(--panel);cursor:zoom-in}
+.shots img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top}
+.shots figcaption{margin-top:8px;font-size:.88rem;line-height:1.5;color:var(--muted)}
+.shot-view{width:min(1200px,94vw);max-height:92vh;margin:auto;padding:16px;border:1px solid var(--rule);background:var(--paper);color:var(--ink)}
+.shot-view::backdrop{background:rgba(0,0,0,.85)}
+.shot-view form{text-align:right;margin-bottom:10px}
+.shot-view img{display:block;max-width:100%;max-height:70vh;margin:0 auto}
+@media(max-width:600px){.shots{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -666,6 +678,33 @@ var result = await kernel.InvokePromptAsync(
 </div></div>
 
 <div id="caseOverlay" class="case-overlay" data-lenis-prevent aria-hidden="true"><div class="case-dialog" data-lenis-prevent role="dialog" aria-modal="true" aria-labelledby="caseTitle"><button id="caseClose" class="case-close" aria-label="Close case study">×</button><div class="case-eyebrow" id="caseEyebrow"></div><h2 id="caseTitle">Project</h2><p id="caseSummary"></p>
+<div class="shots" id="cogShots" hidden>
+  <figure class="shot-main">
+    <button type="button"><img src="images/cognify/main.png" alt="Cognify main workspace" loading="lazy"></button>
+    <figcaption>Workspace: the starting point for exploring your documents.</figcaption>
+  </figure>
+  <figure>
+    <button type="button"><img src="images/cognify/upload.png" alt="Cognify upload screen" loading="lazy"></button>
+    <figcaption>Upload: add files to be parsed and split into chunks.</figcaption>
+  </figure>
+  <figure>
+    <button type="button"><img src="images/cognify/compare.png" alt="Cognify compare screen" loading="lazy"></button>
+    <figcaption>Compare: view information from documents side by side.</figcaption>
+  </figure>
+  <figure>
+    <button type="button"><img src="images/cognify/aiagent.png" alt="Cognify AI agent screen" loading="lazy"></button>
+    <figcaption>AI agent: an assistant view for working through questions.</figcaption>
+  </figure>
+  <figure>
+    <button type="button"><img src="images/cognify/reports.png" alt="Cognify reports screen" loading="lazy"></button>
+    <figcaption>Reports: a summary view of findings.</figcaption>
+  </figure>
+</div>
+<dialog class="shot-view" id="shotView" data-lenis-prevent aria-label="Screenshot preview">
+  <form method="dialog"><button>Close</button></form>
+  <img alt="">
+  <p></p>
+</dialog>
 <h3>Architecture and request flow</h3><p class="case-note" id="caseArchNote"></p><div class="case-architecture" id="caseArchitecture" aria-label="Project architecture"></div><div class="case-columns"><div><h3>Problem and intent</h3><p id="caseProblem"></p><h3>Key engineering decisions</h3><ul id="caseDec"></ul></div><div><h3>Stack</h3><ul id="caseTech"></ul><div id="caseDoneW"><h3>Implemented / explored</h3><ul id="caseDone"></ul></div><h3>Planned or in progress</h3><ul id="casePlan"></ul></div></div>
 <h3>What I'd evaluate next</h3><p id="caseNext"></p><p class="case-note">No live demo is published yet. The repository README is the source of truth for current status.</p><a id="caseRepo" class="btn" href="#" target="_blank" rel="noopener">View on GitHub ↗</a></div></div>
 <div class="debug-overlay" id="debugOverlay" data-lenis-prevent aria-hidden="true">
@@ -907,5 +946,20 @@ document.querySelectorAll('.case-open').forEach(b=>b.addEventListener('click',()
 })();
 </script>
 
+<script>
+(()=>{
+ const shots=document.getElementById('cogShots'),view=document.getElementById('shotView');
+ document.querySelectorAll('.case-open').forEach(b=>b.addEventListener('click',()=>shots.hidden=b.dataset.case!=='cognify'));
+ shots.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+  const img=b.querySelector('img'),big=view.querySelector('img');
+  big.src=img.src;big.alt=img.alt;
+  view.querySelector('p').textContent=b.nextElementSibling.textContent;
+  view.showModal();
+ }));
+ // Esc closes only the preview, not the case study behind it
+ view.addEventListener('keydown',e=>{if(e.key==='Escape')e.stopPropagation()});
+ view.addEventListener('click',e=>{if(e.target===view)view.close()});
+})();
+</script>
 </body>
 </html>
