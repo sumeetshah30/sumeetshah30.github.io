@@ -36,6 +36,7 @@ h2{font:700 clamp(2.4rem,6vw,5.4rem)/.96 var(--disp);font-variation-settings:"wd
 .g-top svg{width:22px;height:22px;fill:none;stroke:#E5352B;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transform-origin:70% 90%;animation:wave 1.6s ease-in-out infinite}
 @keyframes wave{0%,100%{transform:rotate(0)}30%{transform:rotate(14deg)}60%{transform:rotate(-8deg)}}
 .g-word{width:min(92vw,900px);height:auto;overflow:visible}
+#g-text.hi{fill:#F5F3EF;stroke:none;stroke-dasharray:none;stroke-dashoffset:0;font-weight:300;font-size:200px}
 #g-text{font-size:230px;fill:none;stroke:#F5F3EF;stroke-width:1.3;stroke-dasharray:2200;stroke-dashoffset:2200;font-family:'Mrs Saint Delafield',cursive}
 .g-lang{font:600 .78rem var(--disp);letter-spacing:.2em;text-transform:uppercase;margin-top:.4rem}
 .g-next{position:absolute;bottom:2.2rem;left:50%;transform:translateX(-50%);background:none;border:0;color:inherit;font:600 .76rem var(--disp);letter-spacing:.15em;text-transform:uppercase;display:grid;justify-items:center;gap:.5rem;cursor:pointer;padding:.5rem 1rem;white-space:nowrap}
@@ -124,6 +125,7 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:.7rem 1.4rem;font-size:.95rem
 .prin{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem 2rem}.prin h3,.aic h3{font:700 1.1rem var(--disp);margin-bottom:.2rem}.prin p,.aic p{color:var(--muted);font-size:.92rem}
 .aic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem 2rem;margin-top:3rem}.aic div{border-top:1px solid var(--rule);padding-top:1rem}
 .note{border-left:4px solid var(--amber);padding-left:1.2rem;max-width:44rem;color:var(--muted);margin:0 0 2.5rem}
+.prin>div:last-child:nth-child(odd),.aic>div:last-child:nth-child(odd){grid-column:1/-1}
 @media(max-width:899px){.arch,.prin,.aic{grid-template-columns:1fr}}
 /* writing, debug, contact */
 .post{display:grid;grid-template-columns:8rem 1fr auto;gap:2rem;align-items:baseline;padding:2rem 0;border-top:1px solid var(--rule);text-decoration:none;cursor:pointer;transition:padding .25s,background .25s}.post:last-child{border-bottom:1px solid var(--rule)}.post:hover{background:var(--panel);padding-left:1.2rem;padding-right:1.2rem}
@@ -435,7 +437,7 @@ body[data-pal=ink] .hero-aurora .ab{opacity:.16}
 #hero #h1 .ln:first-child{font-size:.4em;letter-spacing:-.02em;margin-bottom:.35em}
 .hero-rotate[hidden],.hero-bottom[hidden]{display:none}
 @media(max-width:760px){#hero #h1{font-size:clamp(2.2rem,10.5vw,3.5rem);max-width:13ch}}
-#sx-lead,#sx-story{padding:0;min-height:100vh;display:flex;align-items:center;background:var(--paper)}
+#sx-lead,#sx-story{padding:0;min-height:100vh;min-height:100svh;display:flex;align-items:center;background:var(--paper)}
 .sx-wrap{width:100%;padding:0 var(--px)}
 #sx-lead-text{font:500 clamp(2rem,5.6vw,5rem)/1.1 var(--disp);letter-spacing:-.045em;max-width:16em}
 .js #sx-lead-text .sx-w{opacity:.14}
@@ -472,7 +474,7 @@ body[data-pal=ink] .hero-aurora .ab{opacity:.16}
 <a class="skip-link" href="#about">Skip to content</a><div id="cur"></div>
 <nav class="pill"><a class="lg" href="#hero"><svg class="lgs" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4C53 38 62 47 96 50 62 53 53 62 50 96 47 62 38 53 4 50 38 47 47 38 50 4Z"/></svg><span>Sumeet Shah</span></a><div class="nav-r"><button class="tgl" id="tgl" type="button" aria-label="Switch to dark theme" aria-pressed="false"></button><button class="menu-btn" type="button" aria-haspopup="dialog" aria-controls="mm" aria-expanded="false">Menu<i></i></button></div></nav>
 <div class="mm" id="mm" role="dialog" aria-modal="true" aria-label="Site menu" aria-hidden="true"><div class="mm-top"><a class="lg" href="#hero"><svg class="lgs" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4C53 38 62 47 96 50 62 53 53 62 50 96 47 62 38 53 4 50 38 47 47 38 50 4Z"/></svg><span>Sumeet Shah</span></a><button class="mm-close" type="button">Close &times;</button></div>
-<ul class="mm-list"><li><a href="#hero">Home</a></li><li><a href="#about">About</a></li><li><a href="#projects">Works</a></li><li><a href="#experience">Highlights</a></li><li><a href="#stack">Toolkit</a></li><li><a href="#approach">Engineering</a></li><li><a href="#applied-ai">Applied AI</a></li><li><a href="#writing">Writing</a></li><li><a href="#contact">Contact</a></li></ul>
+<ul class="mm-list"><li><a href="#hero">Home</a></li><li><a href="#about">About</a></li><li><a href="#projects">Works</a></li><li><a href="#experience">Highlights</a></li><li><a href="#stack">Toolkit</a></li><li><a href="#approach">Engineering</a></li><li><a href="#applied-ai">AI</a></li><li><a href="#writing">Writing</a></li><li><a href="#contact">Contact</a></li></ul>
 <div class="mm-side"><p class="k">Start a conversation</p><a class="mm-big" href="#contact">Use the contact form</a><p class="k">Elsewhere</p><a href="https://github.com/sumeetshah30" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/sumeet-shah30" target="_blank" rel="noopener">LinkedIn</a><a href="SumeetShah-Resume.pdf">R&eacute;sum&eacute; (PDF)</a></div></div>
 <main>
 <section id="hero" aria-labelledby="h1"><canvas class="hero-network" id="heroNetwork" aria-hidden="true"></canvas><div class="hero-aurora" aria-hidden="true"><i class="ab ab1"></i><i class="ab ab2"></i><i class="ab ab3"></i><i class="ab ab4"></i></div><div class="hero3"><div class="h3l">
@@ -482,8 +484,8 @@ body[data-pal=ink] .hero-aurora .ab{opacity:.16}
 <p class="hero-sub rv">Software people can trust, from the first click to the last detail.</p>
 <p class="hero-rotate rv" hidden>I work across <span id="rotatingFocus">cloud systems</span></p>
 <p class="lede rv">I’m always learning how to make the things I build clearer, steadier and a little smarter.</p>
-<div class="cta rv"><a class="btn" href="#projects">Explore my work <span aria-hidden="true">↗</span></a><a class="btn ghost" href="#contact">Get in touch</a></div>
-<div class="hero-social rv" aria-label="Social links"><a href="https://github.com/sumeetshah30" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/sumeet-shah30" target="_blank" rel="noopener">LinkedIn ↗</a><a href="mailto:sumeetshah7007@gmail.com">Email ↗</a><a href="SumeetShah-Resume.pdf">Résumé ↓</a></div>
+<div class="cta rv"><a class="btn" href="#projects">Explore my work</a><a class="btn ghost" href="#contact">Get in touch</a></div>
+<div class="hero-social rv" aria-label="Social links"><a href="https://github.com/sumeetshah30" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/sumeet-shah30" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:sumeetshah7007@gmail.com">Email</a></div>
 <div class="hero-bottom rv" hidden><div class="request-ticker"><span class="ticker-dot"></span><span class="ticker-label">DEMO TRACE</span><code id="requestTicker">GET /api/policies <b>→</b> 200 OK</code></div></div>
 </div></div><a class="scrollcue" href="#sx-lead"><span>Scroll to explore</span><i></i></a></section>
 
@@ -493,7 +495,7 @@ body[data-pal=ink] .hero-aurora .ab{opacity:.16}
 <div class="sx-stage" aria-hidden="true"><div class="sx-slabs" id="sx-slabs"><div style="--i:0"></div><div style="--i:1"></div><div style="--i:2"></div><div style="--i:3"></div><div style="--i:4" id="sx-aislab"></div></div></div>
 <div class="sx-side"><h3 id="sx-t">Every layer has one job.</h3><p class="sx-d" id="sx-d">Pull a well-built system apart and each layer stands on its own.</p>
 <ul class="sx-leg" id="sx-leg">
-<li data-i="4"><b>Applied AI</b><small>Retrieval and models, behind guardrails</small><span class="sx-chips"><i>Claude API</i><i>RAG</i><i>LangGraph</i></span></li>
+<li data-i="4"><b>AI</b><small>Retrieval and models, behind guardrails</small><span class="sx-chips"><i>Claude API</i><i>RAG</i><i>LangGraph</i></span></li>
 <li data-i="3"><b>Interface</b><small>What people see and touch</small><span class="sx-chips"><i>Angular</i><i>React</i></span></li>
 <li data-i="2"><b>Infrastructure</b><small>Data, sign-in and cloud</small><span class="sx-chips"><i>SQL Server</i><i>PostgreSQL</i><i>Okta · JWT</i><i>Azure</i><i>Docker</i></span></li>
 <li data-i="1"><b>Application</b><small>Use cases, one request one job</small><span class="sx-chips"><i>ASP.NET Core</i><i>FastAPI</i></span></li>
@@ -524,13 +526,12 @@ body[data-pal=ink] .hero-aurora .ab{opacity:.16}
 </div>
 </div></div></section>
 
-<section id="stack" data-s="Toolkit"><h2 class="big">Toolkit</h2><p class="sub">What I work with, grouped by the job it does.</p><details class="tk" name="tk" open><summary><span>Backend</span><i aria-hidden="true">&#8599;</i></summary><div class="tkb"><p>Layered APIs are the core of my work.</p><div class="tags"><span>C#</span><span>.NET</span><span>ASP.NET Core</span><span>REST APIs</span><span>Entity Framework Core</span><span>Clean Architecture</span></div></div></details><details class="tk" name="tk"><summary><span>Frontend</span><i aria-hidden="true">&#8599;</i></summary><div class="tkb"><p>Angular apps that talk to those APIs.</p><div class="tags"><span>Angular</span><span>TypeScript</span><span>JavaScript</span><span>HTML and CSS</span></div></div></details><details class="tk" name="tk"><summary><span>Data and security</span><i aria-hidden="true">&#8599;</i></summary><div class="tkb"><p>Databases, sign-in and access control.</p><div class="tags"><span>SQL Server</span><span>PostgreSQL</span><span>JWT</span><span>OAuth and OIDC</span><span>Okta</span><span>Role-based access</span></div></div></details><details class="tk" name="tk"><summary><span>Cloud and DevOps</span><i aria-hidden="true">&#8599;</i></summary><div class="tkb"><p>Shipping and watching live systems.</p><div class="tags"><span>Azure</span><span>Docker</span><span>GitHub Actions</span><span>Amazon EKS</span><span>RabbitMQ</span></div></div></details><details class="tk" name="tk"><summary><span>Applied AI</span><i aria-hidden="true">&#8599;</i></summary><div class="tkb"><p>Personal projects and study, not production work.</p><div class="tags"><span>Python</span><span>FastAPI</span><span>Claude API</span><span>RAG</span><span>Embeddings</span><span>LangGraph</span></div></div></details></section>
+<section id="stack" data-s="Toolkit"><h2 class="big">Toolkit</h2><p class="sub">What I work with, grouped by the job it does.</p><details class="tk" name="tk" open><summary><span>Backend</span><i aria-hidden="true">&#8599;</i></summary><div class="tkb"><p>Layered APIs are the core of my work.</p><div class="tags"><span>C#</span><span>.NET</span><span>ASP.NET Core</span><span>REST APIs</span><span>Entity Framework Core</span><span>Clean Architecture</span></div></div></details><details class="tk" name="tk"><summary><span>Frontend</span><i aria-hidden="true">&#8599;</i></summary><div class="tkb"><p>Angular apps that talk to those APIs.</p><div class="tags"><span>Angular</span><span>TypeScript</span><span>JavaScript</span><span>HTML and CSS</span></div></div></details><details class="tk" name="tk"><summary><span>Data and security</span><i aria-hidden="true">&#8599;</i></summary><div class="tkb"><p>Databases, sign-in and access control.</p><div class="tags"><span>SQL Server</span><span>PostgreSQL</span><span>JWT</span><span>OAuth and OIDC</span><span>Okta</span><span>Role-based access</span></div></div></details><details class="tk" name="tk"><summary><span>Cloud and DevOps</span><i aria-hidden="true">&#8599;</i></summary><div class="tkb"><p>Shipping and watching live systems.</p><div class="tags"><span>Azure</span><span>Docker</span><span>GitHub Actions</span><span>Amazon EKS</span><span>RabbitMQ</span></div></div></details><details class="tk" name="tk"><summary><span>AI</span><i aria-hidden="true">&#8599;</i></summary><div class="tkb"><p>Personal projects and study, not production work.</p><div class="tags"><span>Python</span><span>FastAPI</span><span>Claude API</span><span>RAG</span><span>Embeddings</span><span>LangGraph</span></div></div></details></section>
 
-<section id="approach" data-s="Engineering"><h2>How I structure <em>software.</em></h2><p class="sub">The same habits show up in my work at Accenture and in my personal projects.</p>
-<div class="arch"><svg viewBox="0 0 460 340" role="img" aria-label="Clean Architecture: the API and Angular app depend on the application layer, which depends on the domain"><rect class="r" x="6" y="6" width="448" height="328" rx="10"/><text x="22" y="34" font-size="13">API, Angular app, database</text><rect class="r" x="52" y="62" width="356" height="240" rx="8"/><text x="70" y="90" font-size="13">Application: use cases</text><rect class="r k" x="104" y="118" width="252" height="150" rx="6"/><text x="122" y="150" font-size="13">Domain</text><text x="122" y="174" font-size="12" style="opacity:.7">Business rules</text></svg>
-<div class="prin"><div><h3>Clean Architecture</h3><p>Layers with one job each, so business rules stay independent of frameworks.</p></div><div><h3>API design</h3><p>Clear REST endpoints with validated input and consistent errors.</p></div><div><h3>Secure by default</h3><p>OIDC and JWT for identity, role-based access for permissions.</p></div><div><h3>Data and performance</h3><p>Sensible schemas, and checking the SQL before optimising.</p></div><div><h3>Testing</h3><p>Unit tests around business rules and permission boundaries.</p></div><div><h3>Delivery</h3><p>Docker and GitHub Actions pipelines, deployed on Azure.</p></div></div></div></section>
+<section id="approach" data-s="Engineering"><h2>How I build <em>software.</em></h2><p class="sub">A few habits I rely on in every codebase.</p>
+<div class="prin"><div><h3>API design</h3><p>Clear REST endpoints with validated input and consistent errors.</p></div><div><h3>Secure by default</h3><p>OIDC and JWT for identity, role-based access for permissions.</p></div><div><h3>Data and performance</h3><p>Sensible schemas, and checking the SQL before optimising.</p></div><div><h3>Testing</h3><p>Unit tests around business rules and permission boundaries.</p></div><div><h3>Delivery</h3><p>Docker and GitHub Actions pipelines, deployed on Azure.</p></div></div></section>
 
-<section id="applied-ai" data-s="Applied AI"><h2>Applied AI, learned by <em>building.</em></h2><p class="note">Personal projects and self-study, not production experience. Planned work is labelled as planned.</p><div class="aic"><div><h3>LLM integration</h3><p>Calling the Claude API from C# and Python, and treating model output as untrusted.</p></div><div><h3>RAG and search</h3><p>Answers grounded in a user's own documents using local embeddings. Cognify is the project, now completed.</p></div><div><h3>Agents</h3><p>Review agents in the AI Pull Request Reviewer. Python, FastAPI and LangGraph are planned for Cognify.</p></div><div><h3>Evaluation</h3><p>What I plan to measure: false positives, prompt-injection resistance and answer quality.</p></div></div></section>
+<section id="applied-ai" data-s="AI"><h2>AI, with <em>guardrails.</em></h2><p class="note">The same discipline as the rest of the stack, applied to models.</p><div class="aic"><div><h3>Model integration</h3><p>Language models behind clear contracts, with output validated before anything downstream relies on it.</p></div><div><h3>Retrieval</h3><p>Answers grounded in a user's own documents through search and embeddings.</p></div><div><h3>Agents</h3><p>Agents that review work and report what they find.</p></div></div></section>
 
 <section id="writing" data-s="Writing"><h2>Writing on AI and <em>.NET.</em></h2>
 <div class="list">
@@ -875,6 +876,7 @@ document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',
 /* hero starts hidden; the intro reveals it */
 gsap.set('.ln>span',{yPercent:110});
 /* ---- gate: hello, monogram, then straight into the site ---- */
+try{document.fonts&&document.fonts.load('300 200px Kalam','नमस्ते')}catch(e){}
 const G=$('#gate'),T=$('#g-text'),LB=$('#g-lang'),GR=[['hello','English'],['नमस्ते','Hindi']];
 let st='hello',gi=0,cyc,tlLogo,skipGate=false;
 try{skipGate=!!sessionStorage.getItem('entered')||location.hash.length>1}catch(e){}
@@ -887,8 +889,8 @@ function toLogo(){if(st!=='hello')return;st='logo';cyc&&cyc.kill();gsap.killTwee
  gsap.to([T,LB],{opacity:0,y:-12,duration:.28,ease:'power2.in'});
  gsap.to('#g-hello .g-top, #g-next',{opacity:0,duration:.2,ease:'power1.out'});
  gsap.delayedCall(.32,()=>go());}
-function greet(){if(st!=='hello')return;const g=GR[gi];T.textContent=g[0];LB.textContent=g[1];T.style.fontFamily=g[1]==='Hindi'?"'Kalam',cursive":"'Mrs Saint Delafield',cursive";
- gsap.set([T,LB],{opacity:1});gsap.fromTo(T,{strokeDashoffset:2200},{strokeDashoffset:0,duration:1,ease:'power1.inOut'});gsap.fromTo(LB,{opacity:0},{opacity:1,duration:.4,delay:.5});
+function greet(){if(st!=='hello')return;const g=GR[gi];T.textContent=g[0];LB.textContent=g[1];const hi=g[1]==='Hindi';T.classList.toggle('hi',hi);T.style.fontFamily=hi?"'Kalam','Noto Sans Devanagari','Nirmala UI','Mukta',sans-serif":"'Mrs Saint Delafield',cursive";
+ gsap.set([T,LB],{opacity:1});if(hi){gsap.fromTo(T,{opacity:0,y:14},{opacity:1,y:0,duration:.7,ease:'power2.out'})}else{gsap.fromTo(T,{strokeDashoffset:2200},{strokeDashoffset:0,duration:1,ease:'power1.inOut'})}gsap.fromTo(LB,{opacity:0},{opacity:1,duration:.4,delay:.5});
  cyc=gsap.delayedCall(1.5,()=>{if(gi>=GR.length-1)return toLogo();gsap.to([T,LB],{opacity:0,duration:.25,onComplete:()=>{gi++;greet()}})})}
 function skipAll(){if(st==='done')return;cyc&&cyc.kill();tlLogo&&tlLogo.kill();gsap.killTweensOf('#gate *');G.classList.add('light');['#g-hello','#g-logo','#g-circle'].forEach(x=>{$(x).style.display='none'});go(true)}
 const fs=setTimeout(()=>{if(st!=='done')skipAll()},10000);
@@ -905,7 +907,7 @@ const lt=$('#sx-lead-text'),cur=lt.querySelector('.sx-cursor'),words=[],out=[];
 [...lt.childNodes].forEach(n=>{if(n===cur)return;const hl=n.nodeType===1&&n.classList.contains('sx-hl');n.textContent.split(/(\s+)/).forEach(t=>{if(!t)return;if(/^\s+$/.test(t)){out.push(document.createTextNode(t));return}const w=document.createElement('span');w.className='sx-w';if(hl)w.classList.add('sx-hl');w.textContent=t;words.push(w);out.push(w)})});
 lt.textContent='';out.forEach(n=>lt.appendChild(n));lt.appendChild(cur);
 ScrollTrigger.create({trigger:'#sx-lead',start:'top top',end:'+=110%',pin:true,scrub:true,onUpdate:st=>{const k=Math.round(Math.min(1,st.progress*1.25)*words.length);words.forEach((w,i)=>{w.style.opacity=i<k?1:''})}});
-const cap=[['Start with the rules','The business rules. They know nothing about frameworks, so they rarely change.'],['Then the use cases','One request, one job. Easy to test, easy to change.'],['Then the plumbing','Data, sign-in and cloud. Swap the tool and the layer stays put.'],['Then what people see','The interface talks to the layers below through clear contracts, whichever framework draws it.'],['And now, Applied AI','It sits on top, guarded like any untrusted dependency. Different tools, same discipline.']];
+const cap=[['Start with the rules','The business rules. They know nothing about frameworks, so they rarely change.'],['Then the use cases','One request, one job. Easy to test, easy to change.'],['Then the plumbing','Data, sign-in and cloud. Swap the tool and the layer stays put.'],['Then what people see','The interface talks to the layers below through clear contracts, whichever framework draws it.'],['And now, AI','It sits on top, guarded like any untrusted dependency. Different tools, same discipline.']];
 const sl=[...document.querySelectorAll('#sx-slabs>div')],lg=[...document.querySelectorAll('#sx-leg li')],slabs=$('#sx-slabs'),T=$('#sx-t'),D=$('#sx-d');let last=-2;
 function set(step){if(step===last)return;last=step;const c=step<0?['Every layer has one job.','Pull a well-built system apart and each layer stands on its own.']:cap[step];
 T.style.opacity=D.style.opacity=0;setTimeout(()=>{T.textContent=c[0];D.textContent=c[1];T.style.opacity=D.style.opacity=1},150);
